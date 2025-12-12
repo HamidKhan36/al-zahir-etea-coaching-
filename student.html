@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<div class="sidebar">
+  <h2>Student Panel</h2>
+  <ul>
+    <li><a href="student.html">Dashboard</a></li>
+    <li><a href="attendance.html">My Attendance</a></li>
+    <li><a href="fees.html">My Fees</a></li>
+    <li><a href="timetable.html">My Timetable</a></li>
+    <li><a href="exams.html">My Results</a></li>
+    <li><a href="announcements.html">Announcements</a></li>
+    <li><a href="#" id="logout">Logout</a></li>
+  </ul>
+</div>
+<div class="main-content" id="dashboard">
+  <h1>Welcome, Student</h1>
+</div>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+<script src="assets/js/student.js"></script>
+</body>
+</html>
